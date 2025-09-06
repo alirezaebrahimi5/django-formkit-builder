@@ -1,0 +1,21 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-formkit-builder"
+version = "0.1.0"
+description = "A reusable Django app for custom form building with versioning and status tracking."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Your Name", email = "you@example.com"}]
+license = {text = "MIT"}
+dependencies = [
+  "Django>=4.2",
+  "djangorestframework>=3.14"
+]
+
+[project.urls]
+Homepage = "https://example.com/django-formkit-builder"
+Repository = "https://example.com/django-formkit-builder"
